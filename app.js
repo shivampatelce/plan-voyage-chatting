@@ -15,7 +15,7 @@ connectDB();
 
 app.use(
   cors({
-    origin: 'http://localhost:5173',
+    origin: 'https://plan-voyage.vercel.app',
     methods: ['GET', 'POST'],
     credentials: true,
   })
@@ -25,7 +25,7 @@ app.use(express.json());
 
 const io = new Server(server, {
   cors: {
-    origin: 'http://localhost:5173',
+    origin: 'https://plan-voyage.vercel.app',
     methods: ['GET', 'POST'],
   },
 });
